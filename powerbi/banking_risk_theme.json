@@ -1,0 +1,66 @@
+{
+  "name": "Executive Banking & Credit Risk",
+  "dataColors": [
+    "#0F2942",
+    "#1D5B8C",
+    "#3B82F6",
+    "#D97706",
+    "#C81E1E",
+    "#057A55",
+    "#64748B",
+    "#0E7490"
+  ],
+  "background": "#F4F6F9",
+  "foreground": "#0F172A",
+  "tableAccent": "#1D5B8C",
+  "good": "#057A55",
+  "neutral": "#D97706",
+  "bad": "#C81E1E",
+  "maximum": "#C81E1E",
+  "center": "#F59E0B",
+  "minimum": "#057A55",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#E2E8F0" } },
+            "radius": 8
+          }
+        ],
+        "title": [
+          {
+            "fontColor": { "solid": { "color": "#0F2942" } },
+            "fontFamily": "Segoe UI Semibold",
+            "fontSize": 12
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "color": { "solid": { "color": "#0F2942" } },
+            "fontFamily": "Segoe UI Bold",
+            "fontSize": 24
+          }
+        ],
+        "categoryLabels": [
+          {
+            "color": { "solid": { "color": "#475569" } },
+            "fontFamily": "Segoe UI",
+            "fontSize": 10
+          }
+        ]
+      }
+    }
+  }
+}

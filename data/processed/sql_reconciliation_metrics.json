@@ -1,0 +1,487 @@
+{
+  "validation": {
+    "total_checked": 39717,
+    "score_mismatches": 0,
+    "band_mismatches": 0
+  },
+  "kpis": {
+    "total_loan_applications": 39717.0,
+    "resolved_loans": 38577.0,
+    "current_active_loans": 1140.0,
+    "total_loan_amount": 445602650.0,
+    "total_funded_amount": 434810325.0,
+    "avg_loan_amount": 11219.44,
+    "total_defaulted_loans": 5627.0,
+    "defaulted_loan_amount": 68111375.0,
+    "overall_default_rate_pct": 14.1677,
+    "resolved_default_rate_pct": 14.5864
+  },
+  "by_grade": [
+    {
+      "grade": "A",
+      "total_loans": 10085,
+      "resolved_loans": 10045,
+      "defaulted_loans": 602,
+      "total_loan_amnt": 86982400.0,
+      "avg_loan_amnt": 8624.93,
+      "avg_int_rate_pct": 7.34,
+      "portfolio_default_rate_pct": 5.97,
+      "resolved_default_rate_pct": 5.99
+    },
+    {
+      "grade": "B",
+      "total_loans": 12020,
+      "resolved_loans": 11675,
+      "defaulted_loans": 1425,
+      "total_loan_amnt": 133651350.0,
+      "avg_loan_amnt": 11119.08,
+      "avg_int_rate_pct": 11.02,
+      "portfolio_default_rate_pct": 11.86,
+      "resolved_default_rate_pct": 12.21
+    },
+    {
+      "grade": "C",
+      "total_loans": 8098,
+      "resolved_loans": 7834,
+      "defaulted_loans": 1347,
+      "total_loan_amnt": 89115825.0,
+      "avg_loan_amnt": 11004.67,
+      "avg_int_rate_pct": 13.55,
+      "portfolio_default_rate_pct": 16.63,
+      "resolved_default_rate_pct": 17.19
+    },
+    {
+      "grade": "D",
+      "total_loans": 5307,
+      "resolved_loans": 5085,
+      "defaulted_loans": 1118,
+      "total_loan_amnt": 65160400.0,
+      "avg_loan_amnt": 12278.2,
+      "avg_int_rate_pct": 15.72,
+      "portfolio_default_rate_pct": 21.07,
+      "resolved_default_rate_pct": 21.99
+    },
+    {
+      "grade": "E",
+      "total_loans": 2842,
+      "resolved_loans": 2663,
+      "defaulted_loans": 715,
+      "total_loan_amnt": 45037900.0,
+      "avg_loan_amnt": 15847.26,
+      "avg_int_rate_pct": 17.71,
+      "portfolio_default_rate_pct": 25.16,
+      "resolved_default_rate_pct": 26.85
+    },
+    {
+      "grade": "F",
+      "total_loans": 1049,
+      "resolved_loans": 976,
+      "defaulted_loans": 319,
+      "total_loan_amnt": 19263100.0,
+      "avg_loan_amnt": 18363.3,
+      "avg_int_rate_pct": 19.75,
+      "portfolio_default_rate_pct": 30.41,
+      "resolved_default_rate_pct": 32.68
+    },
+    {
+      "grade": "G",
+      "total_loans": 316,
+      "resolved_loans": 299,
+      "defaulted_loans": 101,
+      "total_loan_amnt": 6391675.0,
+      "avg_loan_amnt": 20226.82,
+      "avg_int_rate_pct": 21.4,
+      "portfolio_default_rate_pct": 31.96,
+      "resolved_default_rate_pct": 33.78
+    }
+  ],
+  "by_income_band": [
+    {
+      "income_band": "Low (<$30K)",
+      "total_loans": 3799,
+      "resolved_loans": 3743,
+      "defaulted_loans": 700,
+      "total_loan_amnt": 20487700.0,
+      "avg_loan_amnt": 5392.92,
+      "avg_int_rate_pct": 11.64,
+      "portfolio_default_rate_pct": 18.43,
+      "resolved_default_rate_pct": 18.7
+    },
+    {
+      "income_band": "Lower-Middle ($30K-$60K)",
+      "total_loans": 16181,
+      "resolved_loans": 15752,
+      "defaulted_loans": 2524,
+      "total_loan_amnt": 150072675.0,
+      "avg_loan_amnt": 9274.62,
+      "avg_int_rate_pct": 11.85,
+      "portfolio_default_rate_pct": 15.6,
+      "resolved_default_rate_pct": 16.02
+    },
+    {
+      "income_band": "Middle ($60K-$90K)",
+      "total_loans": 11409,
+      "resolved_loans": 11049,
+      "defaulted_loans": 1519,
+      "total_loan_amnt": 143108850.0,
+      "avg_loan_amnt": 12543.51,
+      "avg_int_rate_pct": 12.05,
+      "portfolio_default_rate_pct": 13.31,
+      "resolved_default_rate_pct": 13.75
+    },
+    {
+      "income_band": "Upper-Middle ($90K-$120K)",
+      "total_loans": 4553,
+      "resolved_loans": 4398,
+      "defaulted_loans": 480,
+      "total_loan_amnt": 66917375.0,
+      "avg_loan_amnt": 14697.42,
+      "avg_int_rate_pct": 12.29,
+      "portfolio_default_rate_pct": 10.54,
+      "resolved_default_rate_pct": 10.91
+    },
+    {
+      "income_band": "High ($120K+)",
+      "total_loans": 3775,
+      "resolved_loans": 3635,
+      "defaulted_loans": 404,
+      "total_loan_amnt": 65016050.0,
+      "avg_loan_amnt": 17222.79,
+      "avg_int_rate_pct": 12.73,
+      "portfolio_default_rate_pct": 10.7,
+      "resolved_default_rate_pct": 11.11
+    }
+  ],
+  "by_purpose": [
+    {
+      "purpose": "debt_consolidation",
+      "total_loans": 18641,
+      "resolved_loans": 18055,
+      "defaulted_loans": 2767,
+      "total_loan_amnt": 236647300.0,
+      "avg_loan_amnt": 12694.99,
+      "avg_int_rate_pct": 12.49,
+      "portfolio_default_rate_pct": 14.84,
+      "resolved_default_rate_pct": 15.33
+    },
+    {
+      "purpose": "credit_card",
+      "total_loans": 5130,
+      "resolved_loans": 5027,
+      "defaulted_loans": 542,
+      "total_loan_amnt": 60142150.0,
+      "avg_loan_amnt": 11723.62,
+      "avg_int_rate_pct": 11.7,
+      "portfolio_default_rate_pct": 10.57,
+      "resolved_default_rate_pct": 10.78
+    },
+    {
+      "purpose": "other",
+      "total_loans": 3993,
+      "resolved_loans": 3865,
+      "defaulted_loans": 633,
+      "total_loan_amnt": 32213975.0,
+      "avg_loan_amnt": 8067.61,
+      "avg_int_rate_pct": 11.82,
+      "portfolio_default_rate_pct": 15.85,
+      "resolved_default_rate_pct": 16.38
+    },
+    {
+      "purpose": "home_improvement",
+      "total_loans": 2976,
+      "resolved_loans": 2875,
+      "defaulted_loans": 347,
+      "total_loan_amnt": 34334725.0,
+      "avg_loan_amnt": 11537.21,
+      "avg_int_rate_pct": 11.4,
+      "portfolio_default_rate_pct": 11.66,
+      "resolved_default_rate_pct": 12.07
+    },
+    {
+      "purpose": "major_purchase",
+      "total_loans": 2187,
+      "resolved_loans": 2150,
+      "defaulted_loans": 222,
+      "total_loan_amnt": 17835925.0,
+      "avg_loan_amnt": 8155.43,
+      "avg_int_rate_pct": 10.84,
+      "portfolio_default_rate_pct": 10.15,
+      "resolved_default_rate_pct": 10.33
+    },
+    {
+      "purpose": "small_business",
+      "total_loans": 1828,
+      "resolved_loans": 1754,
+      "defaulted_loans": 475,
+      "total_loan_amnt": 24800975.0,
+      "avg_loan_amnt": 13567.27,
+      "avg_int_rate_pct": 13.01,
+      "portfolio_default_rate_pct": 25.98,
+      "resolved_default_rate_pct": 27.08
+    },
+    {
+      "purpose": "car",
+      "total_loans": 1549,
+      "resolved_loans": 1499,
+      "defaulted_loans": 160,
+      "total_loan_amnt": 10498375.0,
+      "avg_loan_amnt": 6777.52,
+      "avg_int_rate_pct": 10.53,
+      "portfolio_default_rate_pct": 10.33,
+      "resolved_default_rate_pct": 10.67
+    },
+    {
+      "purpose": "wedding",
+      "total_loans": 947,
+      "resolved_loans": 926,
+      "defaulted_loans": 96,
+      "total_loan_amnt": 9352600.0,
+      "avg_loan_amnt": 9876.03,
+      "avg_int_rate_pct": 11.89,
+      "portfolio_default_rate_pct": 10.14,
+      "resolved_default_rate_pct": 10.37
+    },
+    {
+      "purpose": "medical",
+      "total_loans": 693,
+      "resolved_loans": 681,
+      "defaulted_loans": 106,
+      "total_loan_amnt": 5726725.0,
+      "avg_loan_amnt": 8263.67,
+      "avg_int_rate_pct": 11.49,
+      "portfolio_default_rate_pct": 15.3,
+      "resolved_default_rate_pct": 15.57
+    },
+    {
+      "purpose": "moving",
+      "total_loans": 583,
+      "resolved_loans": 576,
+      "defaulted_loans": 92,
+      "total_loan_amnt": 3877050.0,
+      "avg_loan_amnt": 6650.17,
+      "avg_int_rate_pct": 11.56,
+      "portfolio_default_rate_pct": 15.78,
+      "resolved_default_rate_pct": 15.97
+    },
+    {
+      "purpose": "vacation",
+      "total_loans": 381,
+      "resolved_loans": 375,
+      "defaulted_loans": 53,
+      "total_loan_amnt": 2081525.0,
+      "avg_loan_amnt": 5463.32,
+      "avg_int_rate_pct": 10.86,
+      "portfolio_default_rate_pct": 13.91,
+      "resolved_default_rate_pct": 14.13
+    },
+    {
+      "purpose": "house",
+      "total_loans": 381,
+      "resolved_loans": 367,
+      "defaulted_loans": 59,
+      "total_loan_amnt": 4980050.0,
+      "avg_loan_amnt": 13071.0,
+      "avg_int_rate_pct": 12.23,
+      "portfolio_default_rate_pct": 15.49,
+      "resolved_default_rate_pct": 16.08
+    },
+    {
+      "purpose": "educational",
+      "total_loans": 325,
+      "resolved_loans": 325,
+      "defaulted_loans": 56,
+      "total_loan_amnt": 2213400.0,
+      "avg_loan_amnt": 6810.46,
+      "avg_int_rate_pct": 11.65,
+      "portfolio_default_rate_pct": 17.23,
+      "resolved_default_rate_pct": 17.23
+    },
+    {
+      "purpose": "renewable_energy",
+      "total_loans": 103,
+      "resolved_loans": 102,
+      "defaulted_loans": 19,
+      "total_loan_amnt": 897875.0,
+      "avg_loan_amnt": 8717.23,
+      "avg_int_rate_pct": 11.44,
+      "portfolio_default_rate_pct": 18.45,
+      "resolved_default_rate_pct": 18.63
+    }
+  ],
+  "by_risk_band": [
+    {
+      "risk_band": "1 - Low Risk",
+      "total_loans": 13062,
+      "resolved_loans": 13042,
+      "defaulted_loans": 851,
+      "total_loan_amnt": 108986975.0,
+      "avg_loan_amnt": 8343.82,
+      "avg_int_rate_pct": 8.32,
+      "portfolio_default_rate_pct": 6.52,
+      "resolved_default_rate_pct": 6.53
+    },
+    {
+      "risk_band": "2 - Moderate Risk",
+      "total_loans": 15423,
+      "resolved_loans": 15052,
+      "defaulted_loans": 2092,
+      "total_loan_amnt": 165525775.0,
+      "avg_loan_amnt": 10732.4,
+      "avg_int_rate_pct": 12.09,
+      "portfolio_default_rate_pct": 13.56,
+      "resolved_default_rate_pct": 13.9
+    },
+    {
+      "risk_band": "3 - High Risk",
+      "total_loans": 7788,
+      "resolved_loans": 7329,
+      "defaulted_loans": 1661,
+      "total_loan_amnt": 107132150.0,
+      "avg_loan_amnt": 13756.05,
+      "avg_int_rate_pct": 15.18,
+      "portfolio_default_rate_pct": 21.33,
+      "resolved_default_rate_pct": 22.66
+    },
+    {
+      "risk_band": "4 - Critical Risk",
+      "total_loans": 3444,
+      "resolved_loans": 3154,
+      "defaulted_loans": 1023,
+      "total_loan_amnt": 63957750.0,
+      "avg_loan_amnt": 18570.78,
+      "avg_int_rate_pct": 18.62,
+      "portfolio_default_rate_pct": 29.7,
+      "resolved_default_rate_pct": 32.44
+    }
+  ],
+  "by_term": [
+    {
+      "term_months": 36,
+      "total_loans": 29096,
+      "defaulted_loans": 3227,
+      "avg_int_rate_pct": 11.0,
+      "portfolio_default_rate_pct": 11.09
+    },
+    {
+      "term_months": 60,
+      "total_loans": 10621,
+      "defaulted_loans": 2400,
+      "avg_int_rate_pct": 14.81,
+      "portfolio_default_rate_pct": 22.6
+    }
+  ],
+  "by_year": [
+    {
+      "issue_year": 2007,
+      "total_loans": 251,
+      "defaulted_loans": 45,
+      "total_loan_amnt": 2219275.0,
+      "portfolio_default_rate_pct": 17.93,
+      "resolved_default_rate_pct": 17.93
+    },
+    {
+      "issue_year": 2008,
+      "total_loans": 1562,
+      "defaulted_loans": 247,
+      "total_loan_amnt": 14390275.0,
+      "portfolio_default_rate_pct": 15.81,
+      "resolved_default_rate_pct": 15.81
+    },
+    {
+      "issue_year": 2009,
+      "total_loans": 4716,
+      "defaulted_loans": 594,
+      "total_loan_amnt": 46436325.0,
+      "portfolio_default_rate_pct": 12.6,
+      "resolved_default_rate_pct": 12.6
+    },
+    {
+      "issue_year": 2010,
+      "total_loans": 11532,
+      "defaulted_loans": 1485,
+      "total_loan_amnt": 122050200.0,
+      "portfolio_default_rate_pct": 12.88,
+      "resolved_default_rate_pct": 12.88
+    },
+    {
+      "issue_year": 2011,
+      "total_loans": 21656,
+      "defaulted_loans": 3256,
+      "total_loan_amnt": 260506575.0,
+      "portfolio_default_rate_pct": 15.04,
+      "resolved_default_rate_pct": 15.87
+    }
+  ],
+  "top_states": [
+    {
+      "addr_state": "CA",
+      "total_loans": 7099,
+      "defaulted_loans": 1125,
+      "total_loan_amnt": 80359325.0,
+      "portfolio_default_rate_pct": 15.85
+    },
+    {
+      "addr_state": "FL",
+      "total_loans": 2866,
+      "defaulted_loans": 504,
+      "total_loan_amnt": 30866175.0,
+      "portfolio_default_rate_pct": 17.59
+    },
+    {
+      "addr_state": "NY",
+      "total_loans": 3812,
+      "defaulted_loans": 495,
+      "total_loan_amnt": 42972850.0,
+      "portfolio_default_rate_pct": 12.99
+    },
+    {
+      "addr_state": "TX",
+      "total_loans": 2727,
+      "defaulted_loans": 316,
+      "total_loan_amnt": 31899450.0,
+      "portfolio_default_rate_pct": 11.59
+    },
+    {
+      "addr_state": "NJ",
+      "total_loans": 1850,
+      "defaulted_loans": 278,
+      "total_loan_amnt": 21930050.0,
+      "portfolio_default_rate_pct": 15.03
+    },
+    {
+      "addr_state": "GA",
+      "total_loans": 1398,
+      "defaulted_loans": 215,
+      "total_loan_amnt": 15814800.0,
+      "portfolio_default_rate_pct": 15.38
+    },
+    {
+      "addr_state": "IL",
+      "total_loans": 1525,
+      "defaulted_loans": 197,
+      "total_loan_amnt": 17473900.0,
+      "portfolio_default_rate_pct": 12.92
+    },
+    {
+      "addr_state": "PA",
+      "total_loans": 1517,
+      "defaulted_loans": 180,
+      "total_loan_amnt": 16119725.0,
+      "portfolio_default_rate_pct": 11.87
+    },
+    {
+      "addr_state": "VA",
+      "total_loans": 1407,
+      "defaulted_loans": 177,
+      "total_loan_amnt": 16246700.0,
+      "portfolio_default_rate_pct": 12.58
+    },
+    {
+      "addr_state": "MD",
+      "total_loans": 1049,
+      "defaulted_loans": 162,
+      "total_loan_amnt": 12074275.0,
+      "portfolio_default_rate_pct": 15.44
+    }
+  ]
+}

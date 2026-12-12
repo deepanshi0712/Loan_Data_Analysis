@@ -1,0 +1,98 @@
+// =============================================================================
+// DAX Measures Library: Loan Default Analysis & Risk Dashboard
+// Model Table: 'Loans' (loaded from VW_PBI_LOAN_RISK_DETAIL or loans_clean.csv)
+// All definitions reconcile 1:1 with Python & Oracle SQL
+// =============================================================================
+
+// --- 1. Core Portfolio Volume & Exposure KPIs ---
+Total Loan Applications =
+COUNTROWS ( 'Loans' )
+
+Total Loan Amount =
+SUM ( 'Loans'[loan_amnt] )
+
+Total Funded Amount =
+SUM ( 'Loans'[funded_amnt] )
+
+Average Loan Amount =
+AVERAGE ( 'Loans'[loan_amnt] )
+
+Average Interest Rate (%) =
+AVERAGE ( 'Loans'[int_rate_pct] ) / 100
+
+// --- 2. Default & Lifecycle KPIs ---
+Total Defaulted Loans =
+CALCULATE (
+    COUNTROWS ( 'Loans' ),
+    'Loans'[is_default] = 1
+)
+
+Total Non-Default Loans =
+CALCULATE (
+    COUNTROWS ( 'Loans' ),
+    'Loans'[is_default] = 0
+)
+
+Resolved Loans =
+CALCULATE (
+    COUNTROWS ( 'Loans' ),
+    'Loans'[is_resolved] = 1
+)
+
+Defaulted Loan Amount =
+CALCULATE (
+    SUM ( 'Loans'[loan_amnt] ),
+    'Loans'[is_default] = 1
+)
+
+// Primary Portfolio Default Rate (Denominator = Total Loan Applications)
+Overall Default Rate =
+DIVIDE ( [Total Defaulted Loans], [Total Loan Applications], 0 )
+
+// Secondary Closed-Loan Default Rate (Denominator = Resolved Loans Only)
+Closed-Loan Default Rate =
+DIVIDE ( [Total Defaulted Loans], [Resolved Loans], 0 )
+
+// Explicit Grade-Level Default Rate Measure (Respects Grade Context / Benchmark)
+Loan Default Rate by Grade =
+DIVIDE (
+    CALCULATE ( [Total Defaulted Loans], ALLEXCEPT ( 'Loans', 'Loans'[grade] ) ),
+    CALCULATE ( [Total Loan Applications], ALLEXCEPT ( 'Loans', 'Loans'[grade] ) ),
+    0
+)
+
+// --- 3. Recovery & Credit Quality Measures ---
+Total Recoveries =
+SUM ( 'Loans'[recoveries] )
+
+Net Principal Recovery Rate =
+DIVIDE ( [Total Recoveries], [Defaulted Loan Amount], 0 )
+
+Extreme Loan Applications =
+CALCULATE (
+    COUNTROWS ( 'Loans' ),
+    'Loans'[is_extreme_loan_amnt] = 1
+)
+
+Extreme Loan Default Rate =
+CALCULATE (
+    [Overall Default Rate],
+    'Loans'[is_extreme_loan_amnt] = 1
+)
+
+Average DTI (%) =
+AVERAGE ( 'Loans'[dti] )
+
+Average Risk Score =
+AVERAGE ( 'Loans'[risk_score] )
+
+// --- 4. Conditional Formatting Helper ---
+Risk Rate Color =
+VAR RateVal = [Overall Default Rate]
+RETURN
+    SWITCH (
+        TRUE (),
+        RateVal >= 0.25, "#C81E1E",
+        RateVal >= 0.15, "#D97706",
+        "#057A55"
+    )

@@ -1,0 +1,8 @@
+grade,grade_order,grade_risk_points,grade_description
+A,1,5,Prime / Very Low Risk
+B,2,15,Near-Prime / Low-Moderate Risk
+C,3,25,Standard / Moderate Risk
+D,4,35,Sub-Standard / Elevated Risk
+E,5,45,Non-Prime / High Risk
+F,6,55,Deep Non-Prime / Very High Risk
+G,7,65,Speculative / Severe Risk

@@ -1,0 +1,15 @@
+purpose_id,purpose,purpose_label
+1,car,Auto / Car
+2,credit_card,Credit Card Refinancing
+3,debt_consolidation,Debt Consolidation
+4,educational,Educational
+5,home_improvement,Home Improvement
+6,house,House / Home Purchase
+7,major_purchase,Major Purchase
+8,medical,Medical
+9,moving,Moving / Relocation
+10,other,Other
+11,renewable_energy,Renewable Energy
+12,small_business,Small Business
+13,vacation,Vacation
+14,wedding,Wedding
