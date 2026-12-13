@@ -18,6 +18,7 @@ PY_METRICS_PATH = PROJECT_ROOT / "data" / "processed" / "python_reconciliation_m
 SQL_METRICS_PATH = PROJECT_ROOT / "data" / "processed" / "sql_reconciliation_metrics.json"
 RECON_REPORT_PATH = PROJECT_ROOT / "docs" / "05_reconciliation_report.md"
 DASHBOARD_HTML_PATH = PROJECT_ROOT / "powerbi" / "interactive_risk_dashboard.html"
+ROOT_INDEX_HTML_PATH = PROJECT_ROOT / "index.html"
 
 
 def verify_dax_logic(df: pd.DataFrame) -> dict:
@@ -209,7 +210,10 @@ def build_interactive_html_dashboard(df: pd.DataFrame) -> None:
       <h1>Loan Default Analysis &amp; Credit Risk Dashboard</h1>
       <p>Interactive Banking Portfolio Analytics • Reconciled with Python &amp; Oracle SQL</p>
     </div>
-    <button class="drill-btn" onclick="resetAll()">Reset All Filters</button>
+    <div style="display:flex;gap:10px;align-items:center;">
+      <a href="https://github.com/deepanshi0712/Loan_Data_Analysis" target="_blank" style="color:#fff;text-decoration:none;font-size:12px;border:1px solid rgba(255,255,255,0.45);padding:5px 11px;border-radius:6px;">GitHub Repo</a>
+      <button class="drill-btn" onclick="resetAll()">Reset All Filters</button>
+    </div>
   </header>
   <div class="container">
     <div class="slicers">
@@ -389,6 +393,7 @@ def build_interactive_html_dashboard(df: pd.DataFrame) -> None:
 </html>
 """
     DASHBOARD_HTML_PATH.write_text(html, encoding="utf-8")
+    ROOT_INDEX_HTML_PATH.write_text(html, encoding="utf-8")
 
 
 if __name__ == "__main__":
