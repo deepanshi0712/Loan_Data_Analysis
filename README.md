@@ -1,3 +1,4 @@
+
 # Loan Default Analysis and Risk Dashboard
 
 End-to-end banking and credit risk analytics project analyzing **39,717 public Lending Club loans** (`$445.60M` total principal) across **Python**, **Oracle SQL**, and **Power BI**, with full cross-tool KPI reconciliation.
@@ -97,3 +98,6 @@ Loan_Data_Analysis/
 - **By Loan Purpose:** `Small Business` leads all purposes at **25.98%** default rate; `Debt Consolidation` accounts for `46.9%` of loan volume (`14.84%` default rate).
 - **By Composite Risk Band:** `1 - Low Risk` (**6.52%**), `2 - Moderate Risk` (**13.56%**), `3 - High Risk` (**21.33%**), `4 - Critical Risk` (**29.70%**).
 - **By Term & Size:** `60-month` loans default at **22.60%** (more than double `36-month` loans at **11.09%**), and IQR-extreme jumbo loans (`>$29,250`) default at **20.57%** vs **13.96%** for standard loans.
+=======
+# Loan_Data_Analysis
+>>>>>>> c8e20cac11cf50545be272f7c5d89b50951fd42a
