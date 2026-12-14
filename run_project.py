@@ -31,6 +31,7 @@ def main() -> None:
     print(f"\n{'=' * 72}")
     print("FULL PROJECT PIPELINE COMPLETED SUCCESSFULLY (0 ERRORS, 0 RECONCILIATION MISMATCHES)")
     print(f"Interactive Dashboard: {PROJECT_ROOT / 'powerbi' / 'interactive_risk_dashboard.html'}")
+    print(f"Power BI Dashboard:    {PROJECT_ROOT / 'powerbi' / 'Loan_Default_Risk_Dashboard.pbix'}")
     print(f"Reconciliation Report: {PROJECT_ROOT / 'docs' / '05_reconciliation_report.md'}")
     print(f"{'=' * 72}")
 

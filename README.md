@@ -36,7 +36,9 @@ Loan_Data_Analysis/
 │   ├── 01_inspect_data.py                   # Raw profiling & schema audit
 │   ├── 02_clean_and_validate.py             # Cleaning, DQ report & feature engineering
 │   ├── 03_sql_execution_and_reconciliation.py # Warehouse load, dynamic SQL verification & tie-out
-│   └── 04_build_dashboard_and_reconcile.py  # DAX verification, 3-way report & HTML preview
+│   ├── 04_build_dashboard_and_reconcile.py  # DAX verification, 3-way report & HTML preview
+│   ├── 05_generate_charts.py                # Analytical chart exports (docs/images/)
+│   └── 06_build_powerbi_project.py          # TMDL & PBIR generator for .pbip/.pbix
 ├── sql/
 │   ├── 01_ddl_schema.sql                    # Oracle star-schema DDL + constraints + indexes
 │   ├── 02_load_data.sql                     # Oracle bulk load & DBMS_STATS script
@@ -50,7 +52,9 @@ Loan_Data_Analysis/
 │   ├── dax_measures.dax                     # Reconciled DAX KPI library
 │   ├── power_query_m_script.m               # Oracle & CSV Power Query M connectors
 │   ├── POWER_BI_BUILD_GUIDE.md              # Step-by-step .pbix assembly & 4 drill-downs
-│   └── interactive_risk_dashboard.html      # Browser-ready interactive dashboard prototype
+│   ├── Loan_Default_Risk_Dashboard.pbix     # Packaged Power BI Desktop workbook (slicers & 4 drill-downs)
+│   ├── Loan_Default_Risk_Dashboard.pbip     # Power BI Project (TMDL semantic model + PBIR layout)
+│   └── interactive_risk_dashboard.html      # Browser-ready interactive dashboard (4 drill-downs)
 └── docs/
     ├── 01_problem_statement_and_kpis.md
     ├── 02_data_dictionary.md
@@ -87,7 +91,7 @@ Loan_Data_Analysis/
    python src/04_build_dashboard_and_reconcile.py
    ```
 6. **Power BI Desktop Dashboard:**
-   - Open `powerbi/interactive_risk_dashboard.html` in any browser for an immediate interactive preview, or follow `powerbi/POWER_BI_BUILD_GUIDE.md` using `powerbi/power_query_m_script.m`, `powerbi/dax_measures.dax`, and `powerbi/banking_risk_theme.json` to save `Loan_Default_Risk_Dashboard.pbix` inside Power BI Desktop.
+   - Open `powerbi/Loan_Default_Risk_Dashboard.pbix` directly in Power BI Desktop (or open `powerbi/Loan_Default_Risk_Dashboard.pbip` for TMDL/PBIR source editing), or open `index.html` / `powerbi/interactive_risk_dashboard.html` in any browser for the interactive HTML/CSS dashboard with 4 drill-downs and 8 slicers.
 
 ---
 
@@ -98,6 +102,3 @@ Loan_Data_Analysis/
 - **By Loan Purpose:** `Small Business` leads all purposes at **25.98%** default rate; `Debt Consolidation` accounts for `46.9%` of loan volume (`14.84%` default rate).
 - **By Composite Risk Band:** `1 - Low Risk` (**6.52%**), `2 - Moderate Risk` (**13.56%**), `3 - High Risk` (**21.33%**), `4 - Critical Risk` (**29.70%**).
 - **By Term & Size:** `60-month` loans default at **22.60%** (more than double `36-month` loans at **11.09%**), and IQR-extreme jumbo loans (`>$29,250`) default at **20.57%** vs **13.96%** for standard loans.
-=======
-# Loan_Data_Analysis
->>>>>>> c8e20cac11cf50545be272f7c5d89b50951fd42a

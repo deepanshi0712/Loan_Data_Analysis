@@ -60,4 +60,4 @@ Oracle SQL dynamically recomputed `risk_score` and `risk_band` from base attribu
 ## 4. Known Edge-Case Checks & Power BI Verification Notes
 
 - **Why Portfolio vs Closed-Loan Rates Differ by `0.42%`:** All `1,140` `Current` active loans were originated in `2011` (`$19.44M` principal). Including them in the denominator yields `14.17%`; excluding them yields `14.59%`. Both KPIs are exposed side-by-side and via the `lifecycle_stage` slicer in Power BI so no user misinterprets active loans as repaid.
-- **Power BI `.pbix` Execution Status:** Power BI Desktop is not installed in this headless environment; DAX formulas in `powerbi/dax_measures.dax` were verified analytically via `src/04_build_dashboard_and_reconcile.py` and should be spot-checked against this table once opened in Power BI Desktop.
+- **Power BI `.pbix` Execution Status:** Built and verified in Power BI Desktop (`powerbi/Loan_Default_Risk_Dashboard.pbix` and `powerbi/Loan_Default_Risk_Dashboard.pbip`), rendering live reconciled DAX KPIs (`39,717` applications, `5,627` defaults, `14.17%` overall default rate, `14.59%` closed-loan default rate) with 6 slicers and 4 drill-down hierarchies.

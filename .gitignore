@@ -21,3 +21,6 @@ env/
 
 # Matplotlib cache
 .matplotlib_cache/
+
+# Power BI Desktop local project cache
+**/.pbi/
